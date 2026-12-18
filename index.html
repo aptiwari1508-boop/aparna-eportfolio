@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aparna Tiwari | E-Portfolio</title>
+  <meta name="description" content="E-portfolio of Aparna Tiwari, Class 9 Dynamic, Sunbeam School Mau.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Aparna Tiwari, home"><span class="logo">AT</span><span>Aparna Tiwari</span></a>
+    <nav id="menu" aria-label="Main">
+      <a href="#about">About</a><a href="#achievements">Achievements</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#interests">Interests</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="themeBtn" aria-label="Switch to dark mode" title="Switch theme">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="meta">Class 9 &middot; Section Dynamic &middot; Sunbeam School Mau</p>
+        <h1>Aparna Tiwari</h1>
+        <p class="lead">I enjoy public speaking, singing and reading. This e-portfolio shows my achievements, skills and interests so far.</p>
+        <div class="hero-cta"><a class="btn primary" href="#achievements">View achievements</a><a class="btn ghost" href="#contact">Contact me</a></div>
+      </div>
+      <figure class="frame">
+        <div class="photo"><span class="initials">AT</span><img src="images/photo.jpg" alt="Portrait of Aparna Tiwari" onerror="this.remove()"></div>
+        <figcaption>Aparna Tiwari, Class 9</figcaption>
+      </figure>
+    </section>
+
+    <section class="facts" aria-label="Quick facts">
+      <div><b>2</b><span>Competitions in 2026</span></div>
+      <div><b>2</b><span>Second-place finishes</span></div>
+      <div><b>5</b><span>Key skills</span></div>
+      <div><b>3</b><span>Hobbies</span></div>
+    </section>
+
+    <section class="section" id="about">
+      <header class="sec-head"><h2>About me</h2></header>
+      <div class="about">
+        <div class="about-text">
+          <p>I am Aparna Tiwari, a student of Class 9 in Section Dynamic at Sunbeam School Mau. I enjoy speaking and singing in front of an audience, and I like reading books in my free time.</p>
+          <p>Mathematics is my favourite subject. I like solving problems step by step, and I try to use the same careful thinking when I prepare speeches and work with my team.</p>
+        </div>
+        <dl class="info">
+          <div><dt>Name</dt><dd>Aparna Tiwari</dd></div>
+          <div><dt>Class</dt><dd>9th, Section Dynamic</dd></div>
+          <div><dt>Registration no.</dt><dd>3696</dd></div>
+          <div><dt>School</dt><dd>Sunbeam School Mau</dd></div>
+          <div><dt>Favourite subject</dt><dd>Mathematics</dd></div>
+          <div><dt>Hobbies</dt><dd>Public speaking, singing, reading</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="achievements">
+      <header class="sec-head"><h2>Achievements</h2><p>Two competitions in 2026, with a second-place finish in both.</p></header>
+      <div class="ach">
+        <article class="card ach-card"><span class="rank">2nd</span><div><h3>Book Decimation</h3><time datetime="2026-04">April 2026</time><p>Organised by Sunbeam School Mau. I secured second position.</p></div></article>
+        <article class="card ach-card"><span class="rank">2nd</span><div><h3>Impetus</h3><time datetime="2026-08">August 2026</time><p>I secured second position again and I am working to improve further.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <header class="sec-head"><h2>Skills</h2><p>What I am good at and keep practising.</p></header>
+      <div class="skills">
+        <article class="card"><h3>Public speaking</h3><p>Speaking clearly and confidently in front of an audience.</p></article>
+        <article class="card"><h3>Singing</h3><p>Performing on stage and expressing feeling through music.</p></article>
+        <article class="card"><h3>Communication</h3><p>Listening carefully and explaining ideas in a simple way.</p></article>
+        <article class="card"><h3>Leadership</h3><p>Taking responsibility and helping a group stay on task.</p></article>
+        <article class="card"><h3>Teamwork</h3><p>Working with classmates and valuing everyone's ideas.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="certificates">
+      <header class="sec-head"><h2>Certificates</h2><p>Click a certificate to view it full size.</p></header>
+      <div class="certs" id="certs"></div>
+    </section>
+
+    <section class="section" id="interests">
+      <header class="sec-head"><h2>Interests</h2><p>What I enjoy outside my studies.</p></header>
+      <div class="skills">
+        <article class="card"><h3>Public speaking</h3><p>Debates, speeches and stage announcements.</p></article>
+        <article class="card"><h3>Singing</h3><p>Learning new songs and performing them.</p></article>
+        <article class="card"><h3>Reading</h3><p>Books that give me new words, ideas and places to imagine.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="future">
+      <header class="sec-head"><h2>What's next</h2><p>I want to keep learning and discover where my strengths can take me.</p></header>
+      <ul class="chips" aria-label="Areas I am exploring"><li>Mathematics</li><li>Public speaking</li><li>Music</li><li>Leadership</li><li>Reading and writing</li></ul>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="contact">
+        <h2>Contact</h2><p>You can write to me at</p><a class="mail" href="mailto:aptiwari.1508@gmail.com">aptiwari.1508@gmail.com</a>
+        <div class="hero-cta"><a class="btn primary" href="mailto:aptiwari.1508@gmail.com">Send an email</a><button class="btn ghost" id="copyBtn" type="button">Copy address</button></div>
+        <p class="status" id="status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>&copy; <span id="year">2026</span> Aparna Tiwari &middot; Class 9 Dynamic &middot; Sunbeam School Mau</p><a href="#top">Back to top</a></footer>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Certificate viewer" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Previous certificate">&#8249;</button>
+    <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-nav next" id="lbNext" aria-label="Next certificate">&#8250;</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
